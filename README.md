@@ -1,35 +1,101 @@
-# E-Commerce Web Application
+# 👟 Sneaker E-Commerce Website
 
-A modern, responsive e-commerce front-end application tailored for a premium sneaker store. It showcases a sleek design and engaging user experience for product browsing and shopping.
+A modern, responsive Sneaker E-Commerce website built using HTML, CSS and JavaScript.
 
-## Features
+## 🌐 Live Demo
 
-- **Responsive Design**: Optimized for different screen sizes, from mobile to desktop.
-- **Modern UI/UX**: Features a sleek, modern interface with interactive elements and smooth transitions.
-- **Product Showcase**: Dynamic presentation of the newest sneaker models.
-- **Search Functionality**: A search bar included in the top navigation.
-- **Interactive Elements**: Hover effects, smooth scrolling, and an interactive navigation menu.
+https://sneaker-ecommerce-eta.vercel.app/
 
-## Technologies Used
+---
+
+## 📸 Preview
+
+(Add screenshots here)
+
+---
+
+## ✨ Features
+
+- Modern UI/UX
+- Responsive Design
+- Hero Video Section
+- Product Search
+- Product Details
+- Quantity Selector
+- Dynamic Price Updates
+- Checkout Popup
+- Form Validation
+- Success Notifications
+- Mobile Friendly
+- Smooth Animations
+
+---
+
+## 🛠 Tech Stack
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- JavaScript (ES6)
 
-## Getting Started
+---
 
-To view the project locally, simply clone the repository and open `index.html` in your preferred web browser. No complex build tools or dependencies are required.
+## 📁 Folder Structure
 
-```bash
-git clone https://github.com/codewithsadee/casmart.git
-cd casmart
-# Open index.html in your browser
+```
+Sneaker-Ecommerce/
+│
+├── img/
+├── vid/
+├── index.html
+├── style.css
+├── app.js
+└── README.md
 ```
 
-## Deployment
+---
 
-The project is production-ready and can be easily deployed to static hosting services like GitHub Pages, Netlify, or Vercel.
+## 🚀 Getting Started
 
-## License
+Clone the repository
 
-This project is licensed under the MIT License.
+```bash
+git clone https://github.com/ADWAITC7/Sneaker-Ecommerce.git
+```
+
+Open
+
+```
+index.html
+```
+
+using Live Server.
+
+---
+
+## 📱 Responsive
+
+✔ Desktop
+
+✔ Tablet
+
+✔ Mobile
+
+---
+
+## 📌 Future Improvements
+
+- Shopping Cart
+- Wishlist
+- Dark Mode
+- Backend Integration
+- Payment Gateway
+- User Authentication
+
+---
+
+## 👨‍💻 Author
+
+Adwait
+
+GitHub:
+https://github.com/ADWAITC7
