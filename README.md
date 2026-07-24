@@ -10,7 +10,10 @@ https://sneaker-ecommerce-eta.vercel.app/
 
 ## 📸 Preview
 
-(Add screenshots here)
+<img width="1823" height="765" alt="image" src="https://github.com/user-attachments/assets/600ad112-62ab-4bc2-80c7-6faf9deadd3d" />
+<img width="1897" height="895" alt="Screenshot 2026-07-24 164238" src="https://github.com/user-attachments/assets/67a2c818-aa8a-4c2a-a8a1-fca2c5e839ff" />
+<img width="1831" height="897" alt="Screenshot 2026-07-24 164308" src="https://github.com/user-attachments/assets/02dc2812-6b9f-42e9-b3fd-03ce0f9456b8" />
+
 
 ---
 
